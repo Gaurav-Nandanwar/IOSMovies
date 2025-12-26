@@ -1,0 +1,18 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Build
+build/
+
+# Secrets
+APIConfig.json
+
+# macOS
+.DS_Store
+
+# SwiftPM
+.swiftpm/
+
